@@ -1,10 +1,12 @@
 ![Ahmad Khan — Full-stack development, AI and interactive graphics](./banner.svg)
 
-[Portfolio](https://ahmad-portfolio-ten-psi.vercel.app/) · [Email me](mailto:ahmadkhankhan6840@gmail.com) · [GitHub activity](https://github.com/pulls?q=is%3Apr+author%3Aahmadkhan-csbs+is%3Amerged)
+[Portfolio](https://ahmad-portfolio-ten-psi.vercel.app/) · [Email me](mailto:ahmadkhankhan6840@gmail.com) · [Merged pull requests](https://github.com/search?q=author%3Aahmadkhan-csbs+is%3Apr+is%3Amerged&type=pullrequests)
 
 I'm Ahmad, a B.Tech student in Computer Science and Business Systems at Techno Main Salt Lake. I build web apps and simulations that let people explore a place, compare options or try an idea for themselves.
 
 **Start with [Orbit](https://orbit-lake-nu.vercel.app/#tour).** Take a guided tour of eight planets, then open the [Earth map](https://orbit-lake-nu.vercel.app/#map) and search for your hometown. You can use a mouse, touch or hand gestures.
+
+[![Orbit showing Saturn and its rings](docs/orbit.jpg)](https://orbit-lake-nu.vercel.app/#tour)
 
 ## Selected projects
 
@@ -16,6 +18,8 @@ I'm Ahmad, a B.Tech student in Computer Science and Business Systems at Techno M
 | [Klinqo AI](https://github.com/ahmadkhan-csbs/Klinqo-AI) | Compare hospital capabilities and estimated costs in a healthcare demo. | [Demo](https://klinqo-ai.vercel.app/) |
 | [Portfolio](https://github.com/ahmadkhan-csbs/Portfolio) | Open the terminal and type `projects` to browse my work. | [Visit](https://ahmad-portfolio-ten-psi.vercel.app/) |
 | [Jarvis](https://github.com/ahmadkhan-csbs/jarvis) | My fork of EricTechPro’s voice-controlled desktop assistant. | [Original](https://github.com/EricTechPro/jarvis) |
+
+I also built [AI Titans Social](https://github.com/ahmadkhan-csbs/AI-TITANS-SOCIAL-V2), a social post editor and scheduling prototype. [Try the dashboard](https://ai-titans-social-v2.vercel.app/).
 
 ## Tools I work with
 
