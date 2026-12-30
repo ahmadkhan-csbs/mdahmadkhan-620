@@ -4,6 +4,14 @@
 
 I'm **Ahmad Khan**, a B.Tech student in Computer Science and Business Systems at Techno Main Salt Lake, Kolkata. I build interactive graphics and web tools with JavaScript, TypeScript and Python.
 
+## OpenStart · Find your first open-source issue
+
+[![OpenStart search with language filters and GitHub issue cards](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/docs/preview.jpg)](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/)
+
+[Find an issue](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/) · [Python](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/?lang=Python) · [JavaScript](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/?lang=JavaScript) · [Documentation](https://ahmadkhan-csbs.github.io/Open-Source-First-Contribution-Finder/?label=documentation) · [View source](https://github.com/ahmadkhan-csbs/Open-Source-First-Contribution-Finder)
+
+Pick a language and bookmark a few issues. Open **Start here** to see whether a task is still available and which files the maintainer mentioned.
+
 ## Orbit · Explore the solar system
 
 [![Saturn in Orbit, with an interactive selector for all eight planets](docs/orbit.jpg)](https://orbit-lake-nu.vercel.app/#tour)
@@ -16,7 +24,6 @@ Try turning Saturn’s rings edge-on. You can drag with a mouse, swipe on a touc
 
 | Source | What to try | Demo |
 | --- | --- | --- |
-| [OpenStart](https://github.com/ahmadkhan-csbs/Open-Source-First-Contribution-Finder) | Search for a GitHub issue and see why it might suit a first contribution. | [Search](https://openstart-pink.vercel.app/) |
 | [Tidebound](https://github.com/ahmadkhan-csbs/Tidebound) | Make a tight turn on Lake Vela and watch the boat’s wake spread. | [Play](https://tidebound-one.vercel.app/) |
 | [AI Titans Social](https://github.com/ahmadkhan-csbs/AI-TITANS-SOCIAL-V2) | Draft a caption and plan a posting schedule in your browser. | [Try the editor](https://ai-titans-social-v2.vercel.app/) |
 | [Klinqo AI](https://github.com/ahmadkhan-csbs/Klinqo-AI) | Compare hospital services and sample costs in a Kolkata healthcare prototype. | [Explore](https://klinqo-ai.vercel.app/) |
